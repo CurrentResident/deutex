@@ -21,3 +21,9 @@ Makefile.in
 .\#*
 .DS_Store
 .vscode
+
+# vim
+*.swp
+
+# general out-of-source build.
+/build*
