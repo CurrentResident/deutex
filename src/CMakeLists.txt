@@ -1,4 +1,4 @@
-find_package(PNG REQUIRED)
+find_package(PNG)
 
 configure_file(config.h.in config.h)
 

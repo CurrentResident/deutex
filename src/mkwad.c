@@ -15,7 +15,11 @@
 #include <sys/types.h>
 #include <sys/stat.h>
 #include <time.h>
-#include <unistd.h>
+#ifdef _WIN32
+#   define ftruncate _chsize_s
+#else
+#   include <unistd.h>
+#endif
 
 #include "tools.h"
 #include "mkwad.h"

@@ -20,7 +20,6 @@
 #include "tools.h"
 
 #include <memory.h>
-#include <utime.h>
 
 #include <time.h>
 #include <ctype.h>
@@ -28,8 +27,12 @@
 #include <sys/stat.h>
 
 #ifdef _WIN32
-#define WIN32_LEAN_AND_MEAN
-#include <windows.h>
+#   include <sys/utime.h>
+
+#   define WIN32_LEAN_AND_MEAN
+#   include <windows.h>
+#else
+#   include <utime.h>
 #endif
 
 static const char hex_digit[16] = "0123456789ABCDEF";
